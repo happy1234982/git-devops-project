@@ -13,6 +13,10 @@ def deploy_app():
     print("Deploying application to staging...")
     print("Deployment completed successfully!")
 
+def deploy_app():
+    print("Deploying with debug logs...")
+    print("Deployment success!")
+
 def main():
     while True:
         show_menu()
