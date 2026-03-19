@@ -12,6 +12,8 @@ def show_version():
 def deploy_app():
     print("Deploying application to staging...")
     print("Deployment completed successfully!")
+def log_activity():
+    print("Logging user activity...")
 
 def main():
     while True:
@@ -22,6 +24,7 @@ def main():
             show_version()
         elif choice == "2":
             deploy_app()
+            log_activity()
         elif choice == "3":
             print("Exiting application...")
             break
