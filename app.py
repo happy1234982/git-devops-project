@@ -19,6 +19,9 @@ def deploy_app():
     print("Deploying with debug logs...")
     print("Deployment success!")
 
+def log_activity():
+    print("Logging user activity...")
+
 def main():
     while True:
         show_menu()
