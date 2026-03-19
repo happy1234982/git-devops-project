@@ -10,8 +10,8 @@ def show_version():
     print("Current Version: 1.0.0")
 
 def deploy_app():
-    print("Deploying application to production...")
-    print("Deployment successful!")
+    print("Deploying application to staging...")
+    print("Deployment completed successfully!")
 
 def main():
     while True:
